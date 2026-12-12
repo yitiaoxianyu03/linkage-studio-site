@@ -17,7 +17,7 @@
 `support.html` 中有两处：
 
 ```text
-https://github.com/yitiaoxianyu/linkage-studio-site/issues/new
+https://github.com/yitiaoxianyu03/linkage-studio-site/issues/new
 ```
 
 把 `yitiaoxianyu` 替换成你的 GitHub 用户名即可。
@@ -34,16 +34,16 @@ https://github.com/yitiaoxianyu/linkage-studio-site/issues/new
 4. 等 1–2 分钟，访问：
 
 ```text
-https://yitiaoxianyu.github.io/linkage-studio-site/
-https://yitiaoxianyu.github.io/linkage-studio-site/privacy.html
-https://yitiaoxianyu.github.io/linkage-studio-site/support.html
+https://yitiaoxianyu03.github.io/linkage-studio-site/
+https://yitiaoxianyu03.github.io/linkage-studio-site/privacy.html
+https://yitiaoxianyu03.github.io/linkage-studio-site/support.html
 ```
 
 5. 把这两个 URL 填入 App Store Connect：
    - Privacy Policy URL → `.../privacy.html`
    - Support URL → `.../support.html`
 
-> 如果仓库名是 `yitiaoxianyu.github.io`，URL 会变成 `https://yitiaoxianyu.github.io/privacy.html` 等。
+> 如果仓库名是 `yitiaoxianyu03.github.io`，URL 会变成 `https://yitiaoxianyu03.github.io/privacy.html` 等。
 
 ## 本地预览
 
